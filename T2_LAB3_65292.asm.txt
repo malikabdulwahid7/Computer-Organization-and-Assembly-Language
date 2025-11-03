@@ -1,0 +1,10 @@
+mov dl,5
+mov dh,7
+mov dl,dh
+mov cl,2
+mov ch,9
+mov bh,8
+add cl,dh
+add dh,dl
+add cl,dl
+add bh,dh

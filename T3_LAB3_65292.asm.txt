@@ -1,0 +1,10 @@
+mov ax,3
+mov ax,6
+mov ax,8
+mov ax,3
+mov bx,9
+add ax,bx
+mov dx,7
+sub dx,ax
+add ax,dx
+add dx,bx

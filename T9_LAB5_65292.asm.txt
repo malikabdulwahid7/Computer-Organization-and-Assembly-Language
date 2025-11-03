@@ -1,0 +1,26 @@
+include 'emu8086.inc'
+.model small
+.stack 100h
+.data
+msg1 db 'number is equal$'
+msg2 db 'number is not equal$'
+.code
+Mian proc
+    mov ax,@data
+    mov ds,ax
+        mov dl,'3'
+        mov ah,1
+        int 21h
+    cmp al,dl
+je move
+         mov dx,offset msg2
+         mov ah,9
+         int 21h
+         Mov ah,4ch
+         Int 21h
+move:
+    mov dx,offset msg1
+    mov ah,9
+    int 21h
+ Mov ah,4ch
+ Int 21h

@@ -1,0 +1,10 @@
+mov bl,4
+mov dl,6
+mov dh,7
+add dl,dh
+mov al,9
+sub al,bl
+mov cx,8365h
+sub cl,bl
+mov cl,78
+mov bl,65

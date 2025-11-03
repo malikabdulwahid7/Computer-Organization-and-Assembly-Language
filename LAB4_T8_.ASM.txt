@@ -1,0 +1,20 @@
+dosseg
+.model small
+.stack 100h
+.data
+.code
+main proc
+mov ah,1
+int 21h
+add al,48
+mov ax,al
+mov ah,1
+int 21h
+add al,48
+mov bx,al
+add ax,bx
+mov ah,2
+mov ah,4ch
+int 21h
+main endp
+end main

@@ -1,0 +1,12 @@
+MOV AX,5
+MOV BX,2
+MOV CX, AX
+jmp calculate
+modify:
+sub ax, bx
+mov dx, ax
+jmp finish
+calculate:
+add ax, bx
+jmp modify
+finish:

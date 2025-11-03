@@ -1,0 +1,10 @@
+mov dx,8
+mov bx,4
+mov ax,7248h
+add ax,dx
+sub dx,bx
+mov bx,8
+mov bx,7
+add bx,dx
+mov bx,5
+mov al,56

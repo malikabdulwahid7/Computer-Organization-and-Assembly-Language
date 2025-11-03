@@ -1,0 +1,14 @@
+mov ax, 0
+MOV BX, 1
+MOV CX, 7
+jmp fibonacci
+stop:
+mov dx, bx
+hlt
+fibonacci:
+mov si, ax
+mov ax, bx
+add bx, si
+dec cx
+jnz fibonacci
+jmp stop
